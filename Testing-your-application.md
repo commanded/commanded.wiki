@@ -1,26 +1,120 @@
-You can use the [[in-memory event store]] to test your application.
+### Tests using the event store and read store
 
-1. Configure the in-memory adapter in the test environment config file `config/test.exs`:
+To test your application using an event store and read model projection you can take advantage of ExUnit's case template feature to have the databases reset between each test execution. This guarantees that each test starts from a known good state and one test won't affect any other.
 
-    ```elixir
-    config :commanded,
-      event_store_adapter: Commanded.EventStore.Adapters.InMemory
-    ```
+First, define a `DataCase` module which is used to reset the event store and read store databases after each test run using the `on_exit/0` callback:
 
-2. Start the in-memory event store and your application in `test/test_helper.exs`:
+```elixir
+# test/support/data_case.ex
+defmodule MyApp.DataCase do
+  use ExUnit.CaseTemplate
 
-    ```elixir
-    {:ok, _pid} = Commanded.EventStore.Adapters.InMemory.start_link()
+  using do
+    quote do
+      import Ecto
+      import Ecto.Changeset
+      import Ecto.Query
+      import Commanded.Assertions.EventAssertions
+    end
+  end
+
+  setup do
     {:ok, _} = Application.ensure_all_started(:my_app)
-    ```
 
-3. Run your tests using the `--no-start` flag:
+    on_exit(fn ->
+      :ok = Application.stop(:my_app)
+      :ok = Application.stop(:commanded)
+      :ok = Application.stop(:eventstore)
 
-    ```console
-    mix test --no-start
-    ```
+      MyApp.Storage.reset!()
+    end)
 
-You can also use an [ExUnit `CaseTemplate` to have the in-memory event store restarted between each test run](https://github.com/commanded/commanded/wiki/In-memory-event-store#exunit-case-template).
+    :ok
+  end
+end
+```
+
+The `DataCase` module uses the following `Storage.reset!/0` function to:
+
+1. Reset the Postgres EventStore database.
+2. Truncate the listed tables in the read store database.
+
+Rename `table1`, `table2`, and `table3` to your own table names and remember to include any new tables when added to your app.
+
+```elixir
+# test/support/storage.ex
+defmodule MyApp.Storage do
+  @doc """
+  Clear the event store and read store databases
+  """
+  def reset! do
+    reset_eventstore()
+    reset_readstore()
+  end
+
+  defp reset_eventstore do
+    config = EventStore.Config.parsed() |> EventStore.Config.default_postgrex_opts()
+
+    {:ok, conn} = Postgrex.start_link(config)
+
+    EventStore.Storage.Initializer.reset!(conn)
+  end
+
+  defp reset_readstore do
+    config = Application.get_env(:my_app, MyApp.Repo)
+
+    {:ok, conn} = Postgrex.start_link(config)
+
+    Postgrex.query!(conn, truncate_readstore_tables(), [])
+  end
+
+  defp truncate_readstore_tables do
+    """
+    TRUNCATE TABLE
+      table1,
+      table2,
+      table3
+    RESTART IDENTITY
+    CASCADE;
+    """
+  end
+end
+```
+
+You need to include the `test/support` files in the test environment Elixir paths by adding the following `elixirc_paths/1` function to your app's `mix.exs` file:
+
+```elixir
+# mix.exs
+defmodule MyApp.Mixfile do
+  use Mix.Project
+  
+  # Include `test/support` files in test environment
+  defp elixirc_paths(:test), do: ["lib", "test/support"]
+  defp elixirc_paths(_), do: ["lib"]
+end
+```
+
+Finally, you can use the `MyApp.DataCase` case template within any test modules that require access to the databases:
+
+```elixir
+# test/example_test.exs
+defmodule MyApp.ExampleTest do
+  use MyApp.DataCase
+ 
+  # Each test will be run against clean read and write databases.
+  # After test execution (regardless of success or failure) the databases will be reset.
+end
+```
+
+Run your tests using: `mix test`
+
+When these tests run they will execute against empty event store and read store databases. The caveat with the approach is that the databases will be reset after your tests run; it won't be possible to look at data contained within database after a test fails to debug the failure. The workaround is to temporarily disable the reset operation, run a single failing test, and then you will be able to look at the data. Note that the next time you run any test it will fail because the databases won't have been reset. Subsequent tests will behave normally, assuming you reinstate the reset behaviour.
+
+--- 
+
+#### Using the in-memory event store for testing
+
+You can use the [[in-memory event store]] to test your application. You can also use an [ExUnit `CaseTemplate` to have the in-memory event store restarted between each test run](https://github.com/commanded/commanded/wiki/In-memory-event-store#exunit-case-template).
 
 ---
 
