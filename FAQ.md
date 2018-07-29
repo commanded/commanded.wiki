@@ -1,7 +1,7 @@
 ## Frequently asked questions
 
 - [What event store can I use with Commanded?](#what-event-store-can-i-use-with-commanded)
-- [Can I use Apache Kafka with Commanded?](can-i-use-apache-kafka-with-commanded)
+- [Can I use Apache Kafka with Commanded?](#can-i-use-apache-kafka-with-commanded)
 - [What versions of the supporting libraries can I use with Commanded?](#what-versions-of-the-supporting-libraries-can-i-use-with-commanded)
 - [How do I build a read model?](#how-do-i-build-a-read-model)
 - [How do I deal with eventually consistent read models?](#how-do-i-deal-with-eventually-consistent-read-models)
