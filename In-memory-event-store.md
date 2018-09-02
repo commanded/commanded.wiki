@@ -24,7 +24,7 @@ ExUnit.start()
 
 #### ExUnit case template
 
-You can use ExUnit's case template feature to restart the in-memory event store for each test run. This will prevent one test from affecting another.
+You can use ExUnit's case template feature to restart the in-memory event store for each test run.
 
 ```elixir
 defmodule InMemoryEventStoreCase do
@@ -44,7 +44,9 @@ defmodule InMemoryEventStoreCase do
 end
 ```
 
-Replace both occurrences of `:my_app` in the above ExUnit case template with the name of your own application. The reason why your app must be stopped and then started between resetting the event store is to ensure all application processes are restarted with their initial state to prevent state from one test affecting another.
+Replace both occurrences of `:my_app` in the above ExUnit case template with the name of your own application. 
+
+The reason why your app must be stopped and then started between resetting the event store is to ensure all application processes are restarted with their initial state to prevent state from one test affecting another.
 
 Use the `InMemoryEventStoreCase` module within any test files that need to use the event store.
 
