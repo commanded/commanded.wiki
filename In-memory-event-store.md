@@ -20,6 +20,8 @@ alias Commanded.Serialization.JsonSerializer
 ExUnit.start()
 ```
 
+You may replace or omit the serializer configuration. By including it here we ensure events used by the tests can be successfully serialized and deserialized.
+
 ### Usage
 
 #### ExUnit case template
