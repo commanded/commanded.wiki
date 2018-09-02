@@ -9,6 +9,17 @@ config :commanded,
   event_store_adapter: Commanded.EventStore.Adapters.InMemory
 ```
 
+You will need to start the in-memory event store in your `test/test_helper.exs` file:
+
+```elixir
+alias Commanded.EventStore.Adapters.InMemory
+alias Commanded.Serialization.JsonSerializer
+
+{:ok, _pid} = InMemory.start_link(serializer: JsonSerializer)
+
+ExUnit.start()
+```
+
 ### Usage
 
 #### ExUnit case template
