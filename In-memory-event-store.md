@@ -30,31 +30,21 @@ You can use ExUnit's case template feature to restart the in-memory event store 
 defmodule InMemoryEventStoreCase do
   use ExUnit.CaseTemplate
 
+  alias Commanded.EventStore.Adapters.InMemory
+
   setup do
-    {:ok, event_store} = Commanded.EventStore.Adapters.InMemory.start_link()
+    on_exit(fn ->
+      :ok = Application.stop(:my_app)
 
-    Application.ensure_all_started(:my_app)
+      InMemory.reset!()
 
-    on_exit fn ->
-     Application.stop(:my_app)
-
-      shutdown(event_store)
-    end
-
-    :ok
-  end
-
-  def shutdown(pid) when is_pid(pid) do
-    Process.unlink(pid)
-    Process.exit(pid, :shutdown)
-
-    ref = Process.monitor(pid)
-    assert_receive {:DOWN, ^ref, _, _, _}, 5_000
+      {:ok, _apps} = Application.ensure_all_started(:my_app)
+    end)
   end
 end
 ```
 
-Note that your own application must be started and stopped after/before the event store. Replace `:my_app` in the above ExUnit case template with the name of your own application.
+Replace both occurrences of `:my_app` in the above ExUnit case template with the name of your own application. The reason why your app must be stopped and then started between resetting the event store is to ensure all application processes are restarted with their initial state to prevent state from one test affecting another.
 
 Use the `InMemoryEventStoreCase` module within any test files that need to use the event store.
 
@@ -62,28 +52,10 @@ Use the `InMemoryEventStoreCase` module within any test files that need to use t
 defmodule ExampleTest do
   use InMemoryEventStoreCase
 
-  # ... your tests
+  # Define your tests here ...
 end
 ```
 
 #### Running your tests
 
-Use the `--no-start` flag to run the tests without starting your application supervisor:
-
-```console
-mix test --no-start
-```
-
-You can configure a mix alias to do this for you:
-
-```elixir
-defmodule MyApp.Mixfile do
-  defp aliases do
-    [
-      "test": ["test --no-start"],
-    ]
-  end
-end
-```
-
-Then you can run `mix test` as usual.
+Run `mix test` as usual to execute the tests using the in-memory event store.
