@@ -7,7 +7,14 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 - [[Getting help]]
 - [[External resources]]
 - [[Compatibility matrix|Compatibility]]
+
+### Who's using Commanded?
+
+- [[Companies using Commanded in production]]
 - [[Built with Commanded]]
+
+### Development & testing
+
 - [[Domain modelling]]
 - [[Testing your application]]
   - [[In-memory event store]]
