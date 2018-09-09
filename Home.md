@@ -11,7 +11,7 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 ### Who's using Commanded?
 
 - [[Companies using Commanded in production]]
-- [[Built with Commanded]]
+- [[Example applications built with Commanded|Built with Commanded]]
 
 ### Development & testing
 
