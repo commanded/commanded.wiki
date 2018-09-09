@@ -6,9 +6,9 @@ Sample Application for Elixir Brasil Talk.
 
 An example app using CQRS and Event Sourcing built with Commanded for a [talk at CodeBEAM SF 2018](https://www.youtube.com/watch?v=S3f6sAXa3-c).
 
-## [Conduit](https://github.com/slashdotdash/conduit) 
+## [Conduit](https://github.com/slashdotdash/conduit) by [Ben Smith](https://github.com/slashdotdash/)
 
-RealWorld example backend implementing the CQRS/ES pattern in Elixir and Phoenix .
+[RealWorld](https://realworld.io/) example backend implementing the CQRS/ES pattern in Elixir and Phoenix .
 
 ## [Release Ping](https://releaseping.com/) by [Leif Gensert](https://github.com/leifg)
 
