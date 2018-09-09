@@ -1,23 +1,19 @@
-- [Bank](https://github.com/bamorim/commanded-bank) by [Bernardo Amorim](https://github.com/bamorim)
+## [Bank](https://github.com/bamorim/commanded-bank) by [Bernardo Amorim](https://github.com/bamorim)
 
-  Sample Application for Elixir Brasil Talk.
+Sample Application for Elixir Brasil Talk.
 
---- 
+## [Coins](https://github.com/bamorim/ex-cbsf2018) by [Bernardo Amorim](https://github.com/bamorim) 
 
-- [Coins](https://github.com/bamorim/ex-cbsf2018) by [Bernardo Amorim](https://github.com/bamorim) 
+An example app using CQRS and Event Sourcing built with Commanded for a [talk at CodeBEAM SF 2018](https://www.youtube.com/watch?v=S3f6sAXa3-c).
 
-  An example app using CQRS and Event Sourcing built with Commanded for a [talk at CodeBEAM SF 2018](https://www.youtube.com/watch?v=S3f6sAXa3-c).
+## [Conduit](https://github.com/slashdotdash/conduit) 
 
---- 
+RealWorld example backend implementing the CQRS/ES pattern in Elixir and Phoenix .
 
-- [Release Ping](https://releaseping.com/) by [Leif Gensert](https://github.com/leifg)
+## [Release Ping](https://releaseping.com/) by [Leif Gensert](https://github.com/leifg)
 
-  Blog post: [My first event sourced application](http://blog.leif.io/my-first-event-sourced-application/)
+- Blog post: [My first event sourced application](http://blog.leif.io/my-first-event-sourced-application/)
 
----
+## [Segment Challenge](https://segmentchallenge.com/) by [Ben Smith](https://github.com/slashdotdash/)
 
-- [Segment Challenge](https://segmentchallenge.com/) by [Ben Smith](https://github.com/slashdotdash/)
-
-  Case Study: [Building a CQRS/ES web application in Elixir using Phoenix](https://10consulting.com/2017/01/04/building-a-cqrs-web-application-in-elixir-using-phoenix/)
-
---- 
+- Case Study: [Building a CQRS/ES web application in Elixir using Phoenix](https://10consulting.com/2017/01/04/building-a-cqrs-web-application-in-elixir-using-phoenix/)
