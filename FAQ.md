@@ -9,7 +9,7 @@
 - [How do I reduce aggregate memory usage?](#how-do-i-reduce-aggregate-memory-usage)
 - [How do I model my aggregates, entities, and aggregate roots?](#how-do-i-model-my-aggregates-entities-and-aggregate-roots)
 - [How do I handle concurrent commands?](#how-do-i-handle-concurrent-commands)
-
+- [How do I enrich commands with external data?](#how-do-i-enrich-commands-with-external-data)
 --- 
 
 ### What event store can I use with Commanded?
@@ -87,3 +87,19 @@ When two commands are sent to the same aggregate instance at the same time the f
 Handling concurrent commands is no different from handling commands sent one after another serially. Your aggregate determines whether a command can be handled or not, how you do so will depend upon your particular business case and what invariants need to be enforced.
 
 Running Commanded on multiple nodes that aren't connected to form a cluster affects the above processing as you may have multiple aggregate instance processes running on different nodes. This is where the event store’s stream version checking (optimistic concurrency) will ensure that concurrent event writes don't conflict. One write will succeed, the other will fail. On the failure node, the _missing_ events are read from the event store, the aggregate state is updated, and the failed command is retried. This is all handled for you automatically by Commanded.
+
+--- 
+
+### How do I enrich commands with external data?
+
+You can enrich commands with external data, such as from an external API or read model projection in one of the following ways:
+
+1. During command handling, in the aggregate.
+2. Before command dispatch.
+3. [Using a command dispatch middleware](https://gist.github.com/slashdotdash/811d754951b2573a82ff14fe8506012e).
+
+Commands are executed serially by each aggregate instance, so if you make an external API request during command execution it will block any other command sent to that aggregate instance. This might be acceptable for your scenario if you don’t expect much concurrency or you’re actually creating a new aggregate.
+
+The middleware approach allows you to keep your aggregate command handling functions pure, and easily testable, by ensuring the command is fully populated before being handled by an aggregate. You can use the following [Commanded middleware for command enrichment](https://gist.github.com/slashdotdash/811d754951b2573a82ff14fe8506012e) gist as an example.
+
+Command dispatch also uses a 5 second timeout by default (same as a `GenServer` call), which can be increased in the [router or during command dispatch](https://github.com/commanded/commanded/blob/master/guides/Commands.md#timeouts).
