@@ -1,4 +1,6 @@
-### Domain-Driven Design: Tackling Complexity in the Heart of Software by Eric Evans
+### [Domain-Driven Design: Tackling Complexity in the Heart of Software](https://www.oreilly.com/library/view/domain-driven-design-tackling/0321125215/) by Eric Evans
+
+> This is not a book about specific technologies.  It offers readers a systematic approach to domain-driven design, presenting an extensive set of design best practices, experience-based techniques, and fundamental principles that facilitate the development of software projects facing complex domains. Intertwining design and development practice, this book incorporates numerous examples based on actual projects to illustrate the application of domain-driven design to real-world software development.
 
 ### [Effective Aggregate Design](http://dddcommunity.org/library/vernon_2011/) by Vaughn Vernon
 
