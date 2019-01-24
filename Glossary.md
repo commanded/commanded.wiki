@@ -32,4 +32,4 @@ An [event handler](#event-handler) that populates a read model projection from d
 
 ### Router
 
-Maps a command to its corresponding handler function.
+Maps a command to its corresponding handler function or aggregate module.
