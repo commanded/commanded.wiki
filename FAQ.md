@@ -60,9 +60,9 @@ Use Commanded's [`:strong` consistency guarantee](https://github.com/slashdotdas
 
 Make your projections liberal in what they accept, conservative in what they do. Design them in a way that they cannot crash. You shouldn’t be using database constraints in the read model; invariants are protected by the aggregates. Once a domain event has happened you *must* be able to handle it. As an example, use an "upsert" instead of an insert to prevent duplicates in a projection. Ecto has support for doing [upserts using the `:on_conflict` option](https://hexdocs.pm/ecto/Ecto.Repo.html#c:insert/2-upserts).
 
-You can also configure the restart strategy of each individual projector, so that instead of restarting it is stopped on error (e.g. `:temporary` restart strategy). You must have a way of being notified of exceptions and errors so that you can manually step in and fix the issue, then restart the projector. This ensures your app continues working, but without the errored projector.
+Event handlers, such as read model projectors, can implement an [`error/3` callback function](https://github.com/commanded/commanded/blob/master/guides/Events.md#error3-callback) to handle any exceptions or errors. It allows you to decide whether to stop the process, skip the problematic event, or retry to attempt to resolve transient problems.
 
-There's a pending feature request to add event handler error handling ([#110](https://github.com/commanded/commanded/issues/110)). This would provide an `error/3` callback allowing you to handle individual errors within the event handler, or skip the problematic event.
+You can also configure the restart strategy of each individual projector, so that instead of restarting it is stopped on error (e.g. `:temporary` restart strategy). You must have a way of being notified of exceptions and errors so that you can manually step in and fix the issue, then restart the projector. This ensures your app continues working, but without the errored projector.
 
 ---
 
