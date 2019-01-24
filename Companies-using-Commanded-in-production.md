@@ -18,13 +18,13 @@
 
 > Compete against your friends, teammates, and fellow club riders — ride a different Strava segment each month 
 
-In production since December 2016, now has hundreds of thousands of events.
+- In production since December 2016, now has hundreds of thousands of events.
 
 --- 
 
 ### National Research Council of Canada - "Project Gadget"
 
-Using Greg Young's Event Store via the [Commanded Extreme adapter](https://github.com/commanded/commanded-extreme-adapter).
+- Using Greg Young's Event Store via the [Commanded Extreme adapter](https://github.com/commanded/commanded-extreme-adapter).
 
 --- 
 
