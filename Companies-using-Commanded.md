@@ -10,7 +10,7 @@
 
 > A new bank for small & medium-sized businesses.
 
-- [Choosing an architecture](https://medium.com/margobank/choosing-an-architecture-85750e1e5a03) by Joan Zapata
+- [Choosing an architecture](https://medium.com/margobank/choosing-an-architecture-85750e1e5a03) by Joan Zapata.
 
 --- 
 
@@ -22,17 +22,11 @@
 
 --- 
 
-### National Research Council of Canada - "Project Gadget"
-
-- Using Greg Young's Event Store via the [Commanded Extreme adapter](https://github.com/commanded/commanded-extreme-adapter).
-
---- 
-
 ### [UTRUST](https://utrust.com/)
 
 > UTRUST is building the cryptocurrency payment platform of the future.
 
-- [UTRUST — Product Update](https://medium.com/utrust/utrust-product-update-april-19-2018-dade65daaa63)
+- [How we are building UTRUST](https://medium.com/utrust/how-we-are-building-utrust-2dfa0b5d8e41) by Luís Ferreira.
 
 --- 
 
