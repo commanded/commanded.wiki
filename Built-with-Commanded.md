@@ -17,3 +17,7 @@ An example app using CQRS and Event Sourcing built with Commanded for a [talk at
 ## [Segment Challenge](https://segmentchallenge.com/) by [Ben Smith](https://github.com/slashdotdash/)
 
 - Case Study: [Building a CQRS/ES web application in Elixir using Phoenix](https://10consulting.com/2017/01/04/building-a-cqrs-web-application-in-elixir-using-phoenix/)
+
+--- 
+
+See also: [[Companies using Commanded]]
