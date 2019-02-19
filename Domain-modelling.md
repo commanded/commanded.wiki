@@ -1,7 +1,3 @@
-### [Domain-Driven Design: Tackling Complexity in the Heart of Software](https://www.oreilly.com/library/view/domain-driven-design-tackling/0321125215/) by Eric Evans
-
-> This is not a book about specific technologies.  It offers readers a systematic approach to domain-driven design, presenting an extensive set of design best practices, experience-based techniques, and fundamental principles that facilitate the development of software projects facing complex domains. Intertwining design and development practice, this book incorporates numerous examples based on actual projects to illustrate the application of domain-driven design to real-world software development.
-
 ### [Effective Aggregate Design](http://dddcommunity.org/library/vernon_2011/) by Vaughn Vernon
 
 > Aggregates are one of the more challenging aspects of tactical modeling. Developers often end up with large clusters of objects that do not give good performance and scalability. In this three-part series, Vaughn Vernon walks through some common design pitfalls, discusses the pros and cons of various aggregate modeling choices, and provides rules of thumb to guide modeling of aggregates. He de-emphasizes such concerns as navigation through object graphs and instead focuses on digging out real consistency constraints in the business domain, with tips to help the team sift through the usual pile of competing use-cases.
