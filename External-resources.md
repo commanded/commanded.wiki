@@ -2,6 +2,8 @@
 
 - [My First Event Sourced Application](https://www.codementor.io/leifio/my-first-event-sourced-application-flj7z32hl) by [Leif Gensert](https://twitter.com/leifg) - Building an event sourced application using [Commanded](https://github.com/commanded/commanded).
 
+- [Event Sourcing With Elixir](https://blog.nootch.net/post/event-sourcing-with-elixir/) by [Bruno Antunes](https://twitter.com/b_antunes) - A multi-part blog series on event sourcing with Elixir using Commanded.
+
 ### Books
 
 - [Building Conduit](https://leanpub.com/buildingconduit) by Ben Smith - Applying CQRS/ES to an Elixir and Phoenix web app.
