@@ -18,6 +18,12 @@
 
 > Domain-Driven Design fills that need. This is not a book about specific technologies. It offers readers a systematic approach to domain-driven design, presenting an extensive set of design best practices, experience-based techniques, and fundamental principles that facilitate the development of software projects facing complex domains. Intertwining design and development practice, this book incorporates numerous examples based on actual projects to illustrate the application of domain-driven design to real-world software development.
 
+### [Domain-Driven Design Reference](https://domainlanguage.com/ddd/reference/) by Eric Evans
+
+> This document is meant as a convenient reference for those who know the principles of Domain-Driven Design (DDD). It does not contain full explanations of DDD or even of the terms and patterns covered. It is intended to be used as a complement to books and other resources available to those learning about DDD.
+
+[Free to download PDF](http://domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf).
+
 ### [Life Beyond Transactions: An Apostate's Opinion](http://www-db.cs.wisc.edu/cidr/cidr2007/papers/cidr07p15.pdf) by Pat Helland
 
 > This paper explores  and  names some of the practical approaches used in the implementations of  large-scale  mission-critical  applications in a world which rejects distributed transactions. We discuss the management of fine-grained pieces of application data which may be repartitioned over time as the application grows. We also  discuss the design patterns used in sending messages between these repartitionable pieces of data.
