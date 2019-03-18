@@ -10,6 +10,7 @@
 - [How do I model my aggregates, entities, and aggregate roots?](#how-do-i-model-my-aggregates-entities-and-aggregate-roots)
 - [How do I handle concurrent commands?](#how-do-i-handle-concurrent-commands)
 - [How do I enrich commands with external data?](#how-do-i-enrich-commands-with-external-data)
+- [How do I schedule commands for later dispatch?](#how-do-i-schedule-commands-for-later-dispatch)
 --- 
 
 ### What event store can I use with Commanded?
@@ -103,3 +104,9 @@ Commands are executed serially by each aggregate instance, so if you make an ext
 The middleware approach allows you to keep your aggregate command handling functions pure, and easily testable, by ensuring the command is fully populated before being handled by an aggregate. You can use the following [Commanded middleware for command enrichment](https://gist.github.com/slashdotdash/811d754951b2573a82ff14fe8506012e) gist as an example.
 
 Command dispatch also uses a 5 second timeout by default (same as a `GenServer` call), which can be increased in the [router or during command dispatch](https://github.com/commanded/commanded/blob/master/guides/Commands.md#timeouts).
+
+---
+
+### How do I schedule commands for later dispatch?
+
+Use [Commanded scheduler](https://github.com/commanded/commanded-scheduler) to schedule one-off commands to be dispatched at a date in the future. It was built to work with Commanded and exposes an API to schedule commands directly and it supports [scheduling a command from a process manager](https://github.com/commanded/commanded-scheduler/blob/master/guides/Usage.md#dispatch-a-scheduled-command).
