@@ -109,4 +109,24 @@ Command dispatch also uses a 5 second timeout by default (same as a `GenServer` 
 
 ### How do I schedule commands for later dispatch?
 
-Use [Commanded scheduler](https://github.com/commanded/commanded-scheduler) to schedule one-off commands to be dispatched at a date in the future. It was built to work with Commanded and exposes an API to schedule commands directly and it supports [scheduling a command from a process manager](https://github.com/commanded/commanded-scheduler/blob/master/guides/Usage.md#dispatch-a-scheduled-command).
+Use [Commanded scheduler](https://github.com/commanded/commanded-scheduler) to schedule one-off commands to be dispatched at a date in the future. 
+
+It was built to work with Commanded and exposes an API to schedule commands directly:
+
+```elixir
+Commanded.Scheduler.schedule_once("schedule-" <> ticket_uuid, %TimeoutReservation{..}, ~N[2020-01-01 12:00:00])
+```
+
+It also supports [scheduling a command from a process manager](https://github.com/commanded/commanded-scheduler/blob/master/guides/Usage.md#dispatch-a-scheduled-command):
+
+```elixir
+def handle(%TicketProcessManager{}, %TicketReserved{} = event) do
+  %TicketReserved{ticket_uuid: ticket_uuid, expires_at: expires_at} = event
+
+  %ScheduleOnce{
+    schedule_uuid: "schedule-" <> ticket_uuid,
+    command: %TimeoutReservation{ticket_uuid: ticket_uuid},
+    due_at: expires_at
+  }
+end
+```
