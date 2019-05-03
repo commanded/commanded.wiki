@@ -19,7 +19,11 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 - [[Testing your application]]
   - [[In-memory event store]]
 
-#### Further reading
+### Monitoring
+
+- [[Telemetry]]
+
+### Further reading
 
 - [Really Simple CQRS](https://kalele.io/blog-posts/really-simple-cqrs/) by Vaughn Vernon
 - [CQRS/ES best practices and guidance](https://github.com/slashdotdash/cqrs-best-practices)
