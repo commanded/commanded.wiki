@@ -18,6 +18,7 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 - [[Domain modelling]]
 - [[Testing your application]]
   - [[In-memory event store]]
+- [[Tooling]]
 
 ### Monitoring
 
