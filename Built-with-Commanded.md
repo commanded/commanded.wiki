@@ -1,3 +1,7 @@
+## [Attend](https://github.com/drteeth/attend) by [Ben Moss](https://github.com/drteeth)
+
+Example app for [Event sourcing/CQRS in Elixir with Commanded](https://drteeth.github.io/attend-elixir-talk/) talk presented at Toronto Elixir meetup.
+
 ## [Bank](https://github.com/bamorim/commanded-bank) by [Bernardo Amorim](https://github.com/bamorim)
 
 Sample Application for Elixir Brasil Talk.
