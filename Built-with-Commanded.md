@@ -10,6 +10,10 @@ An example app using CQRS and Event Sourcing built with Commanded for a [talk at
 
 [RealWorld](https://realworld.io/) example backend implementing the CQRS/ES pattern in Elixir and Phoenix .
 
+## [Gift card demo](https://github.com/slashdotdash/gift-card-demo/) by [Ben Smith](https://github.com/slashdotdash/) 
+
+A Commanded demo application focused around a simplified gift card domain using Phoenix LiveView for realtime UI updates.
+
 ## [Release Ping](https://releaseping.com/) by [Leif Gensert](https://github.com/leifg)
 
 - Blog post: [My first event sourced application](http://blog.leif.io/my-first-event-sourced-application/)
