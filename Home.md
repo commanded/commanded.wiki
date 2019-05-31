@@ -26,9 +26,9 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 
 ### Further reading
 
-- [Really Simple CQRS](https://kalele.io/blog-posts/really-simple-cqrs/) by Vaughn Vernon
-- [CQRS/ES best practices and guidance](https://github.com/slashdotdash/cqrs-best-practices)
 - [Awesome Elixir and CQRS](https://github.com/slashdotdash/awesome-elixir-cqrs)
+- [CQRS/ES best practices and guidance](https://github.com/slashdotdash/cqrs-best-practices)
+- [Really Simple CQRS](https://kalele.io/blog-posts/really-simple-cqrs/) by Vaughn Vernon
 
 ### Related projects
 
