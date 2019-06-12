@@ -6,6 +6,10 @@ Example app for [Event sourcing/CQRS in Elixir with Commanded](https://drteeth.g
 
 Sample Application for Elixir Brasil Talk.
 
+## [BankAPI](https://github.com/sardaukar/bank_api) by [Bruno Antunes](https://github.com/sardaukar)
+
+Code from the [blog post series](https://blog.nootch.net/post/event-sourcing-with-elixir/) on Event Sourcing with Elixir.
+
 ## [Coins](https://github.com/bamorim/ex-cbsf2018) by [Bernardo Amorim](https://github.com/bamorim) 
 
 An example app using CQRS and Event Sourcing built with Commanded for a [talk at CodeBEAM SF 2018](https://www.youtube.com/watch?v=S3f6sAXa3-c).
