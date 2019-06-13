@@ -1,3 +1,9 @@
+### Commanded Debugger by [zdenal](https://github.com/zdenal)
+
+[Tool for debugging events/commands](https://github.com/zdenal/commanded_debugger) from your applications. 
+
+--- 
+
 ### Commanded Process Map by [zdenal](https://github.com/zdenal)
 
 You can use [Commanded process map](https://github.com/zdenal/commanded_events_map) to visualise your application's commands, events, aggregates, event handlers, and process managers.
