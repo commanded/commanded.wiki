@@ -1,6 +1,6 @@
 Compatibility of Commanded releases with its related libraries.
 
-### Event stores
+### Event store
 
 | Commanded | EventStore adapter | Extreme adapter |
 | --------- | ------------------ | --------------- |
