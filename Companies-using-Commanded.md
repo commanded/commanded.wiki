@@ -1,3 +1,9 @@
+### [Daivergent](https://daivergent.com/)
+
+> Daivergent is the future of work for supporting AI and Data Products. Unlocking the unique aptitude of people on the autism spectrum, connecting companies to a high-quality workforce through its innovative platform
+
+- In production since April 2019.
+
 ### [Hyr.work](https://hyr.work/)
 
 > Hyr’s fully mobile platform allows talented, driven workers an option to choose their hours and pick up shifts in a pinch. For business, Hyr connects them with accountable, rated workers, fast, at the best possible price.
