@@ -4,6 +4,8 @@
 
 - In production since April 2019.
 
+--- 
+
 ### [Hyr](https://hyr.work/)
 
 > Hyr's fully mobile platform allows talented, driven workers an option to choose their hours and pick up shifts in a pinch. For business, Hyr connects them with accountable, rated workers, fast, at the best possible price.
