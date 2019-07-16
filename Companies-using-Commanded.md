@@ -4,9 +4,9 @@
 
 - In production since April 2019.
 
-### [Hyr.work](https://hyr.work/)
+### [Hyr](https://hyr.work/)
 
-> Hyr’s fully mobile platform allows talented, driven workers an option to choose their hours and pick up shifts in a pinch. For business, Hyr connects them with accountable, rated workers, fast, at the best possible price.
+> Hyr's fully mobile platform allows talented, driven workers an option to choose their hours and pick up shifts in a pinch. For business, Hyr connects them with accountable, rated workers, fast, at the best possible price.
 
 - In production since July 2018, using the Postgres-based Elixir [EventStore](http://github.com/commanded/eventstore) storing millions of events.
 
