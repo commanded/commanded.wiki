@@ -43,10 +43,13 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 
 #### Multi-node distribution
 
+- [Commanded Horde registry](https://github.com/uberbrodt/commanded_horde_registry)
 - [Commanded Swarm registry](https://github.com/commanded/commanded-swarm-registry)
-- [Commanded scheduler](https://github.com/commanded/commanded-scheduler)
 
 #### Read model projections
 
 - [Commanded Ecto projections](https://github.com/commanded/commanded-ecto-projections)
-- [Commanded Horde registry](https://github.com/uberbrodt/commanded_horde_registry)
+
+#### Scheduling
+
+- [Commanded scheduler](https://github.com/commanded/commanded-scheduler)
