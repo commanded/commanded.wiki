@@ -18,6 +18,10 @@ An example app using CQRS and Event Sourcing built with Commanded for a [talk at
 
 [RealWorld](https://realworld.io/) example backend implementing the CQRS/ES pattern in Elixir and Phoenix .
 
+## [Consent](https://github.com/rodrigobotti/cqrs_es_consent) by [Rodrigo Botti](https://github.com/rodrigobotti)
+
+Patient consent management example app described in "[My Journey into CQRS and Event Sourcing](https://medium.com/@rodrigo.botti/my-journey-into-cqrs-and-event-sourcing-4bd7d0c1c670)".
+
 ## [Gift card demo](https://github.com/slashdotdash/gift-card-demo/) by [Ben Smith](https://github.com/slashdotdash/) 
 
 A Commanded demo application focused around a simplified gift card domain using Phoenix LiveView for realtime UI updates.
