@@ -10,12 +10,12 @@ Provides [common macros for messaging](https://github.com/trbngr/commanded_messa
 
 --- 
 
+### Commanded.Middleware.Uniqueness by [vheathen](https://github.com/vheathen)
+
+A Commanded [middleware for checking certain values uniqueness](https://github.com/vheathen/commanded-uniqueness-middleware) during commands dispatch.
+
+--- 
+
 ### Commanded Process Map by [zdenal](https://github.com/zdenal)
 
 You can use [Commanded process map](https://github.com/zdenal/commanded_events_map) to visualise your application's commands, events, aggregates, event handlers, and process managers.
-
-#### Example
-
-The following example has been generated from the [Conduit](https://github.com/slashdotdash/conduit) sample repo.
-
-![Output sample](https://github.com/zdenal/commanded_events_map/blob/master/assets/example.gif?raw=true)
