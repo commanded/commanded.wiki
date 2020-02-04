@@ -1,10 +1,18 @@
+### [Axle Payments](https://www.axlepayments.com/)
+
+> Axle Payments is a tech-enabled invoice factoring and trade finance business, focused on the freight and logistics industry.
+
+- Used in production since August 2019.
+
+---
+
 ### [Daivergent](https://daivergent.com/)
 
 > Daivergent is the future of work for supporting AI and Data Products. Unlocking the unique aptitude of people on the autism spectrum, connecting companies to a high-quality workforce through its innovative platform
 
 - In production since April 2019.
 
---- 
+---
 
 ### [Hyr](https://hyr.work/)
 
