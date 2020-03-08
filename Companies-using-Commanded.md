@@ -35,6 +35,15 @@
 > Compete against your friends, teammates, and fellow club riders — ride a different Strava segment each month 
 
 - In production since December 2016, now has hundreds of thousands of events.
+- Retired in March 2020.
+
+--- 
+
+### [SimpleBet](https://www.simplebet.io)
+
+> Reimagining the way the sports betting industry develops and delivers product.
+
+- Going into production with Commanded in early 2020.
 
 --- 
 
