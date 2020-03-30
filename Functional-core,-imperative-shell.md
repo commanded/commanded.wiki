@@ -5,6 +5,7 @@ The [functional core, imperative shell](https://www.destroyallsoftware.com/scree
 - Aggregate:
   - `f(state, command) => list(events)`
   - `f(state, event) => state`
+
 - Process Manager:
   - `f(state, event) => list(commands)`
   - `f(state, event) => state`
