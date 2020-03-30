@@ -3,11 +3,11 @@ The [functional core, imperative shell](https://www.destroyallsoftware.com/scree
 [Aggregates](https://hexdocs.pm/commanded/aggregates.html) and [process managers](https://hexdocs.pm/commanded/process-managers.html) are the building blocks which are used to host the functional core. These are where you write pure functions:
 
 - Aggregate:
-  - f(state, command) => list(events)
-  - f(state, event) => state
+  - `f(state, command) => list(events)`
+  - `f(state, event) => state`
 - Process Manager:
-  - f(state, event) => list(commands)
-  - f(state, event) => state
+  - `f(state, event) => list(commands)`
+  - `f(state, event) => state`
 
 Decisions are always recorded as domain events (as an immutable list of domain-specific facts).
 
