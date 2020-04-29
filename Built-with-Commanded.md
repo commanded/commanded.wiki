@@ -10,6 +10,12 @@ Sample Application for Elixir Brasil Talk.
 
 Code from the [blog post series](https://blog.nootch.net/post/event-sourcing-with-elixir/) on Event Sourcing with Elixir.
 
+## [Bonfire](https://bonfire.ooo/) by [Qiu Hua](https://github.com/qhwa)
+
+A Phoenix web application to share books you are reading and loving. Uses Commanded for event sourcing and Phoenix LiveView for minimal JavaScript interactivity.
+
+- [Source code](https://github.com/qhwa/bonfire)
+
 ## [Coins](https://github.com/bamorim/ex-cbsf2018) by [Bernardo Amorim](https://github.com/bamorim) 
 
 An example app using CQRS and Event Sourcing built with Commanded for a [talk at CodeBEAM SF 2018](https://www.youtube.com/watch?v=S3f6sAXa3-c).
