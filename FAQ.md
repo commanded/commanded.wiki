@@ -17,11 +17,11 @@
 
 You can choose between:
 
-- [EventStore](https://github.com/slashdotdash/eventstore) by Ben Smith
+- Elixir [EventStore](https://github.com/slashdotdash/eventstore) by Ben Smith
   - Implemented in Elixir, MIT licensed event store that uses PostgreSQL (v9.5 or later) as the underlying storage engine.
   - [commanded_eventstore_adapter](https://github.com/slashdotdash/commanded-eventstore-adapter)
 
-- Greg Young's [Event Store](https://geteventstore.com/)
+- [EventStore.com](https://eventstore.com/)
   - An open-source, functional database with Complex Event Processing in JavaScript.
   - [commanded_extreme_adapter](https://github.com/slashdotdash/commanded-extreme-adapter)
 
