@@ -29,7 +29,8 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 
 - [Awesome Elixir and CQRS](https://github.com/slashdotdash/awesome-elixir-cqrs)
 - [CQRS/ES best practices and guidance](https://github.com/slashdotdash/cqrs-best-practices)
-- [Really Simple CQRS](https://kalele.io/blog-posts/really-simple-cqrs/) by Vaughn Vernon
+- [Really simple CQRS](https://kalele.io/blog-posts/really-simple-cqrs/) by Vaughn Vernon
+- [Practical design duidelines for successful event sourcing](https://www.continuousimprover.com/2020/06/guidelines-event-sourcing.html) by Dennis Doomen.
 
 ### Related projects
 
