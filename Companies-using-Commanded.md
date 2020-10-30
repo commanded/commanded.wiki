@@ -39,7 +39,7 @@
 
 --- 
 
-### [SimpleBet](https://www.simplebet.io)
+### [Simplebet](https://www.simplebet.io)
 
 > Reimagining the way the sports betting industry develops and delivers product.
 
