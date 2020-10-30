@@ -12,7 +12,7 @@
 
 - In production since April 2019.
 
----
+--- 
 
 ### [Hyr](https://hyr.work/)
 
@@ -43,7 +43,8 @@
 
 > Reimagining the way the sports betting industry develops and delivers product.
 
-- Going into production with Commanded in early 2020.
+- Using Commanded in production since 2020.
+- Powering a back-end service which supports [FanDuel PlayAction](https://www.fanduel.com/fanduelplayaction).
 
 --- 
 
