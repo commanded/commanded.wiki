@@ -53,7 +53,7 @@ defmodule MyApp.Storage do
   end
 
   defp reset_eventstore do
-    config = EventStore.Config.parsed() |> EventStore.Config.default_postgrex_opts()
+    config = MyEventStore.config()
 
     {:ok, conn} = Postgrex.start_link(config)
 
