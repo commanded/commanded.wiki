@@ -23,8 +23,6 @@ defmodule MyApp.DataCase do
 
     on_exit(fn ->
       :ok = Application.stop(:my_app)
-      :ok = Application.stop(:commanded)
-      :ok = Application.stop(:eventstore)
 
       MyApp.Storage.reset!()
     end)
