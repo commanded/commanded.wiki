@@ -5,11 +5,14 @@ Commanded provides an in-memory event store implementation, for **test use only*
 Ensure you configure the in-memory adapter in your environment config file, `config/test.exs`:
 
 ```elixir
-config :commanded, event_store_adapter: Commanded.EventStore.Adapters.InMemory
-config :commanded, Commanded.EventStore.Adapters.InMemory, serializer: Commanded.Serialization.JsonSerializer
-```
+# config/test.exs
 
-Since Commanded v0.18.0 you no longer need to start the in-memory event store process, it will be started for you when the Commanded application starts.
+config :my_app, MyApp.App,
+  event_store: [
+    adapter: Commanded.EventStore.Adapters.InMemory,
+    serializer: Commanded.Serialization.JsonSerializer
+  ]
+```
 
 You may replace or omit the serializer configuration. By including it here we ensure events used by the tests can be successfully serialized and deserialized.
 
@@ -26,11 +29,10 @@ defmodule InMemoryEventStoreCase do
   alias Commanded.EventStore.Adapters.InMemory
 
   setup do
+    {:ok, _apps} = Application.ensure_all_started(:my_app)
+
     on_exit(fn ->
       :ok = Application.stop(:my_app)
-      :ok = Application.stop(:commanded)
-
-      {:ok, _apps} = Application.ensure_all_started(:my_app)
     end)
   end
 end
