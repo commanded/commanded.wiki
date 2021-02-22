@@ -5,8 +5,6 @@ Commanded provides an in-memory event store implementation, for **test use only*
 Ensure you configure the in-memory adapter in your environment config file, `config/test.exs`:
 
 ```elixir
-# config/test.exs
-
 config :my_app, MyApp.App,
   event_store: [
     adapter: Commanded.EventStore.Adapters.InMemory,
