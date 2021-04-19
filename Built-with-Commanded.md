@@ -32,11 +32,17 @@ Patient consent management example app described in "[My Journey into CQRS and E
 
 A Commanded demo application focused around a simplified gift card domain using Phoenix LiveView for realtime UI updates.
 
+## [Micro Words](https://github.com/vasspilka/micro_words) by [Vasilis Spilka](https://github.com/vasspilka)
+
+Microwords is an online content sharing platform/game. As a "character" you create and explore a world of content. One can think of it as a mix between minecraft and twitter.
+
+* [Source code](https://github.com/vasspilka/micro_words)
+
 ## [Release Ping](https://releaseping.com/) by [Leif Gensert](https://github.com/leifg)
 
 - Blog post: [My first event sourced application](http://blog.leif.io/my-first-event-sourced-application/)
 
-## [Segment Challenge](https://segmentchallenge.com/) by [Ben Smith](https://github.com/slashdotdash/)
+## Segment Challenge by [Ben Smith](https://github.com/slashdotdash/)
 
 - Case Study: [Building a CQRS/ES web application in Elixir using Phoenix](https://10consulting.com/2017/01/04/building-a-cqrs-web-application-in-elixir-using-phoenix/)
 - [Source code](https://github.com/slashdotdash/segment-challenge/)
