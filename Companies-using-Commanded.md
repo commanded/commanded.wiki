@@ -6,6 +6,14 @@
 
 ---
 
+### [Canary Monitoring, Inc.](https://canarymonitor.com/)
+
+> Canary offers performance and availability monitoring for the infrastructure, APIs, and SaaS that your application depends on. Canary gives you web, Slack, and Microsoft Teams experiences to stay up-to-date and get alerted when things go wrong with your third-party dependencies.
+
+* In production since May, 2021. Commanded powers every human and machine interaction within Canary's platform.
+
+---
+
 ### [Daivergent](https://daivergent.com/)
 
 > Daivergent is the future of work for supporting AI and Data Products. Unlocking the unique aptitude of people on the autism spectrum, connecting companies to a high-quality workforce through its innovative platform
