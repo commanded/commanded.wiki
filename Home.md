@@ -6,7 +6,6 @@ Use Commanded to build your own Elixir applications following the CQRS/ES patter
 - [[Glossary]]
 - [[Getting help]]
 - [[External resources]]
-- [[Compatibility matrix|Compatibility]]
 
 ### Who's using Commanded?
 
