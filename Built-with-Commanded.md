@@ -6,6 +6,10 @@ Example app for [Event sourcing/CQRS in Elixir with Commanded](https://drteeth.g
 
 Sample Application for Elixir Brasil Talk.
 
+## [Bank](https://github.com/vasspilka/bank) by [Vasilis Spilka](https://github.com/vasspilka)
+
+Sample Bank application used for my 2021 ElxirConf presentation.
+
 ## [BankAPI](https://github.com/sardaukar/bank_api) by [Bruno Antunes](https://github.com/sardaukar)
 
 Code from the [blog post series](https://blog.nootch.net/post/event-sourcing-with-elixir/) on Event Sourcing with Elixir.
