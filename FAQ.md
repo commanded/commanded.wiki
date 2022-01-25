@@ -2,7 +2,6 @@
 
 - [What event store can I use with Commanded?](#what-event-store-can-i-use-with-commanded)
 - [Can I use Apache Kafka with Commanded?](#can-i-use-apache-kafka-with-commanded)
-- [What versions of the supporting libraries can I use with Commanded?](#what-versions-of-the-supporting-libraries-can-i-use-with-commanded)
 - [How do I build a read model?](#how-do-i-build-a-read-model)
 - [How do I deal with eventually consistent read models?](#how-do-i-deal-with-eventually-consistent-read-models)
 - [How do I handle read model projections that crash?](#how-do-i-handle-read-model-projections-that-crash)
@@ -36,12 +35,6 @@ No, and it's probably [not a good idea to use Kafka as an event store](https://m
 Kafka is ideal for event streaming, but not persisting domain events. It might be a good complement to your event store as a way of transporting events to downstream query services, read models, or other services.
 
 --- 
-
-### What versions of the supporting libraries can I use with Commanded?
-
-Please refer to the [[Compatibility matrix|Compatibility]] for supported versions of Commanded and its related libraries.
-
----
 
 ### How do I build a read model?
 
