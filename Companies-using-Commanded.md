@@ -6,11 +6,11 @@
 
 ---
 
-### [Canary Monitoring, Inc.](https://canarymonitor.com/)
+### [Metrist](https://metrist.io/)
 
-> Canary offers performance and availability monitoring for the infrastructure, APIs, and SaaS that your application depends on. Canary gives you web, Slack, and Microsoft Teams experiences to stay up-to-date and get alerted when things go wrong with your third-party dependencies.
+> Metrist monitors the performance and availability of third party infrastructure and APIs, offering clear and definitive service health status that drives faster, more effective incident response, with less toil and confusion.
 
-* In production since May, 2021. Commanded powers every human and machine interaction within Canary's platform.
+* In production since May, 2021. Commanded powers every human and machine interaction within Metrist's platform.
 
 ---
 
