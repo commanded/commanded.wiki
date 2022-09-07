@@ -55,7 +55,7 @@ defmodule MyApp.Storage do
 
     {:ok, conn} = Postgrex.start_link(config)
 
-    EventStore.Storage.Initializer.reset!(conn)
+    EventStore.Storage.Initializer.reset!(conn, config)
   end
 
   defp reset_readstore do
