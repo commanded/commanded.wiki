@@ -30,11 +30,11 @@
 
 --- 
 
-### [Margo Bank](https://margo.com/)
+### [Memo Bank](https://memo.bank/)
 
 > A new bank for small & medium-sized businesses.
 
-- [Choosing an architecture](https://medium.com/margobank/choosing-an-architecture-85750e1e5a03) by Joan Zapata.
+- [Choosing an architecture]( https://memo.bank/en/magazine/choosing-an-architecture) by Joan Zapata.
 
 --- 
 
